@@ -1,0 +1,93 @@
+[
+  {
+    "id": "spec_01",
+    "full_id": "spec_01_deadstock_coffee_streetwear_6s",
+    "title": "Footwear & Streetwear Rain Cinema Hook",
+    "vertical": "D2C Footwear & Portland Streetwear",
+    "type": "video",
+    "url": "./assets/spec_hooks/spec_01_deadstock_coffee_streetwear_6s.mp4",
+    "qa_sheet_url": "./assets/spec_hooks/spec_01_deadstock_coffee_streetwear_6s_qa.jpg",
+    "specs": "1920x1080 \u00b7 24.0 fps \u00b7 -13.2 LUFS \u00b7 -1.3 dBTP \u00b7 6.0s",
+    "qa_status": "PASS (Broadcast EBU R128 + Motion Verified)",
+    "bytes": 10338276,
+    "sha256_short": "b96fc6528845219f"
+  },
+  {
+    "id": "spec_02",
+    "full_id": "spec_02_tanner_goods_craft_forge_6s",
+    "title": "Heritage Craft, Forge & Night Road Hook",
+    "vertical": "D2C Heritage Leather, Gear & Auto",
+    "type": "video",
+    "url": "./assets/spec_hooks/spec_02_tanner_goods_craft_forge_6s.mp4",
+    "qa_sheet_url": "./assets/spec_hooks/spec_02_tanner_goods_craft_forge_6s_qa.jpg",
+    "specs": "1920x1080 \u00b7 24.0 fps \u00b7 -13.8 LUFS \u00b7 -2.7 dBTP \u00b7 6.0s",
+    "qa_status": "PASS (Broadcast EBU R128 + Motion Verified)",
+    "bytes": 12613675,
+    "sha256_short": "9651f2930e818d28"
+  },
+  {
+    "id": "spec_03",
+    "full_id": "spec_03_archon_tabletop_miniatures_6s",
+    "title": "Tabletop Miniature & Prism Diorama Ad Hook",
+    "vertical": "Tabletop & Miniature Publishers (9:16 Reels/Kickstarter)",
+    "type": "video",
+    "url": "./assets/spec_hooks/spec_03_archon_tabletop_miniatures_6s.mp4",
+    "qa_sheet_url": "./assets/spec_hooks/spec_03_archon_tabletop_miniatures_6s_qa.jpg",
+    "specs": "1080x1920 \u00b7 24.0 fps \u00b7 -13.2 LUFS \u00b7 -1.4 dBTP \u00b7 6.0s",
+    "qa_status": "PASS (Broadcast EBU R128 + Motion Verified)",
+    "bytes": 7781890,
+    "sha256_short": "dffdfb81ecce7137"
+  },
+  {
+    "id": "spec_04",
+    "full_id": "spec_04_hooded_horse_3d_game_action_6s",
+    "title": "Real-Time 3D Engine Launch Action Hook",
+    "vertical": "Boutique Indie Game Publishers (Steam / Trailers)",
+    "type": "video",
+    "url": "./assets/spec_hooks/spec_04_hooded_horse_3d_game_action_6s.mp4",
+    "qa_sheet_url": "./assets/spec_hooks/spec_04_hooded_horse_3d_game_action_6s_qa.jpg",
+    "specs": "1920x1080 \u00b7 24.0 fps \u00b7 -13.2 LUFS \u00b7 -2.0 dBTP \u00b7 6.0s",
+    "qa_status": "PASS (Broadcast EBU R128 + Motion Verified)",
+    "bytes": 27372917,
+    "sha256_short": "75ad8c97d09394a5"
+  },
+  {
+    "id": "spec_05",
+    "full_id": "spec_05_hinterland_twilight_beverage_6s",
+    "title": "Twilight Neon Beverage & Night City Hook",
+    "vertical": "D2C Specialty Beverage & Apparel",
+    "type": "video",
+    "url": "./assets/spec_hooks/spec_05_hinterland_twilight_beverage_6s.mp4",
+    "qa_sheet_url": "./assets/spec_hooks/spec_05_hinterland_twilight_beverage_6s_qa.jpg",
+    "specs": "1920x1080 \u00b7 24.0 fps \u00b7 -12.4 LUFS \u00b7 -1.5 dBTP \u00b7 6.0s",
+    "qa_status": "PASS (Broadcast EBU R128 + Motion Verified)",
+    "bytes": 14055200,
+    "sha256_short": "07f5cb3b12d4cec1"
+  },
+  {
+    "id": "plate_tabletop",
+    "full_id": "plate_tabletop",
+    "title": "32mm Tabletop Campaign Key Art \u2014 Clockwork Stage",
+    "vertical": "Tabletop & Miniature Crowdfunding",
+    "type": "image",
+    "url": "./assets/still_tabletop_diorama.png",
+    "qa_sheet_url": null,
+    "specs": "High-Res Key Art \u00b7 Print & Campaign Banner Ready \u00b7 Zero Garbled Text",
+    "qa_status": "ACCEPTED (Independent Second-Seat Verified)",
+    "bytes": 2809369,
+    "sha256_short": "daae229709d4535d"
+  },
+  {
+    "id": "plate_terrain",
+    "full_id": "plate_terrain",
+    "title": "32mm Resin Terrain & Miniature Showcase Plate",
+    "vertical": "STL & Physical Boxed Game Publishers",
+    "type": "image",
+    "url": "./assets/still_miniature_terrain.png",
+    "qa_sheet_url": null,
+    "specs": "High-Res Key Art \u00b7 Print & Campaign Banner Ready \u00b7 Zero Garbled Text",
+    "qa_status": "ACCEPTED (Independent Second-Seat Verified)",
+    "bytes": 3162875,
+    "sha256_short": "2d0fb116af5d846b"
+  }
+]

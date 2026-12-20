@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cascade Frame — Commercial Motion, 3D &amp; Campaign Retainer Studio</title>
+  <meta name="description" content="Flat monthly commercial video, 3D launch trailers, and broadcast-QC'd campaign retainers from Portland, OR — funding permanent remote US W-2 creative careers with full benefits." />
+  <meta property="og:title" content="Cascade Frame — Commercial Motion &amp; Campaign Retainer Studio" />
+  <meta property="og:description" content="Cinema-grade brand spots, 72-hour Proof Pilots ($850), EBU R128 broadcast QA, and real remote US W-2 jobs with full benefits." />
+  <meta property="og:image" content="./assets/hero_studio_stage.jpg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="telemetry-bar">
+    <div class="brand-lockup">
+      <div class="brand-aperture" aria-hidden="true"></div>
+      <div>
+        <div class="brand-wordmark">Cascade Frame</div>
+        <div class="brand-sub">Portland, OR · Remote-First US W-2 Commercial Studio</div>
+      </div>
+    </div>
+
+    <nav class="nav-links" aria-label="Primary sections">
+      <a href="#screening">01 / Screening Room</a>
+      <a href="#rates">02 / Rate Ledger</a>
+      <a href="#jobs">03 / Remote W-2 Impact</a>
+      <a href="#slate">04 / Book $850 Pilot</a>
+    </nav>
+
+    <div class="live-signal">
+      <span class="live-dot"></span>
+      <span>BOOKING Q1 SLOTS · 72H PILOT SLA</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-stage">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-editorial">
+        <div>
+          <div class="kicker">Commercial Motion · 3D Product &amp; Tabletop Key Art · Broadcast QA</div>
+          <h1 class="hero-title">
+            Cinema-grade brand spots.<br />
+            <em>Zero agency bloat.</em><br />
+            Real remote W-2 careers.
+          </h1>
+          <p class="hero-lead">
+            Flat monthly creative retainers for D2C brands, tabletop publishers, and indie game studios.
+            Every cut ships at 24fps with EBU R128 broadcast loudness (<code>-13.2 LUFS</code>),
+            independent second-seat editorial review, and a SHA-256 verification receipt — while your retainer
+            directly funds permanent US remote W-2 jobs with full medical, dental, vision, and 401(k).
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#slate" onclick="selectTier('pilot')">Start $850 72-Hour Proof Pilot</a>
+            <a class="btn-secondary" href="#screening">Inspect QA-Verified Reels</a>
+          </div>
+        </div>
+
+        <div class="hero-spec-strip">
+          <div>
+            <div class="spec-label">Entry Proof Pilot</div>
+            <div class="spec-val">$850 / 72 Hours</div>
+          </div>
+          <div>
+            <div class="spec-label">Broadcast Audio Spec</div>
+            <div class="spec-val">-13.2 LUFS · -1.5 dBTP</div>
+          </div>
+          <div>
+            <div class="spec-label">Jobs Funded Per 4 Retainers</div>
+            <div class="spec-val">1 Full-Benefits W-2 Seat</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-slate-col" aria-label="Studio Production Slate">
+        <div class="production-slate">
+          <div class="slate-clapper"></div>
+          <div class="slate-body">
+            <div class="slate-row">
+              <span class="slate-key">Production House</span>
+              <span class="slate-val">CASCADE FRAME STUDIO</span>
+            </div>
+            <div class="slate-row">
+              <span class="slate-key">Headquarters</span>
+              <span class="slate-val">PORTLAND, OREGON (US REMOTE)</span>
+            </div>
+            <div class="slate-row">
+              <span class="slate-key">QA Enforcement</span>
+              <span class="slate-val">BROADCAST GATE + 2ND-SEAT REVIEW</span>
+            </div>
+            <div class="slate-row">
+              <span class="slate-key">Verified Portfolio Cuts</span>
+              <span class="slate-val" id="slate-asset-count">7 VERIFIED MASTERS</span>
+            </div>
+            <div class="slate-row">
+              <span class="slate-key">Pilot Credit Policy</span>
+              <span class="slate-val">100% APPLIED TO MONTH 1</span>
+            </div>
+            <div class="slate-row">
+              <span class="slate-key">Direct Studio Desk</span>
+              <span class="slate-val"><a href="mailto:andrew.white.cog@gmail.com" style="text-decoration:underline;">andrew.white.cog@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 01 / SCREENING ROOM -->
+    <section class="band" id="screening">
+      <div class="band-inner">
+        <div class="section-head">
+          <div>
+            <div class="section-index">01 / Live Screening Room &amp; Film-Gate Receipts</div>
+            <h2 class="section-title">Real masters. Broadcast-measured.</h2>
+          </div>
+          <p class="section-note">
+            Every 6-second spec proof and key-art plate below is served with real cryptographic SHA-256
+            hashes, measured EBU R128 loudness, and inspectable 6-frame QA contact sheets.
+          </p>
+        </div>
+
+        <div class="deep-link-banner" id="deep-link-banner"></div>
+
+        <div class="screening-bay">
+          <div class="monitor-stage">
+            <div class="monitor-bezel-top">
+              <span class="rec-badge" id="mon-channel-tag">CH-01 // LOADING…</span>
+              <span id="mon-specs">1920×1080 · 24.0 fps</span>
+            </div>
+            <div class="monitor-viewport">
+              <video id="mon-video" controls playsinline preload="metadata"></video>
+              <img id="mon-image" alt="Selected studio proof plate" style="display:none;" />
+            </div>
+            <div class="monitor-hud">
+              <span id="mon-qa-badge" style="color: var(--emerald); font-weight: 700;">VERIFIED QA PASS</span>
+              <div class="monitor-controls">
+                <button type="button" class="ctrl-btn active" id="btn-view-master" onclick="setMonitorMode('master')">Master Output</button>
+                <button type="button" class="ctrl-btn" id="btn-view-qa" onclick="setMonitorMode('qa')">Inspect 6-Frame QA Sheet</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="channel-rack" id="channel-rack" role="tablist" aria-label="Studio Showreel Channels"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / EDITORIAL RATE LEDGER -->
+    <section class="band band-white" id="rates">
+      <div class="band-inner">
+        <div class="section-head">
+          <div>
+            <div class="section-index">02 / Transparent Commercial Rate Ledger</div>
+            <h2 class="section-title">Predictable retainers. Start with an $850 proof.</h2>
+          </div>
+          <p class="section-note">
+            Never gamble $25,000 on an untested agency pitch. Start with a 72-hour Proof Pilot credited 100%
+            toward your first retainer month, or lock a rolling monthly studio desk with 14-day flexibility.
+          </p>
+        </div>
+
+        <div class="rate-ledger">
+          <div class="rate-row">
+            <div>
+              <div class="tier-tag">Entry Proof · Zero Risk</div>
+              <h3 class="tier-name">72-Hour Proof Pilot</h3>
+              <div class="tier-cadence">100% credited to Month 1 retainer</div>
+            </div>
+            <div>
+              <div class="tier-price">$850</div>
+              <div class="tier-cadence">One-Time · 50% Deposit</div>
+            </div>
+            <ul class="tier-deliverables">
+              <li>1 hero 15s commercial spot in both 16:9 &amp; 9:16 (24fps)</li>
+              <li>3 art-directed campaign key-art stills</li>
+              <li>Broadcast loudness master + SHA-256 QA verification pack</li>
+            </ul>
+            <div>
+              <button type="button" class="ledger-btn" onclick="selectTier('pilot')">Load Pilot Slate</button>
+            </div>
+          </div>
+
+          <div class="rate-row">
+            <div>
+              <div class="tier-tag">Retainer Tier 01</div>
+              <h3 class="tier-name">Sprint Reel</h3>
+              <div class="tier-cadence">Ideal for Kickstarter &amp; emerging D2C</div>
+            </div>
+            <div>
+              <div class="tier-price">$2,500</div>
+              <div class="tier-cadence">Per Month · 72h SLA</div>
+            </div>
+            <ul class="tier-deliverables">
+              <li>4 multi-format campaign spots / mo (16:9 + 9:16)</li>
+              <li>6 hero campaign &amp; product stills / mo</li>
+              <li>2 revision rounds + automated &amp; human 2nd-seat QA</li>
+            </ul>
+            <div>
+              <button type="button" class="ledger-btn" onclick="selectTier('sprint')">Load Sprint Tier</button>
+            </div>
+          </div>
+
+          <div class="rate-row featured">
+            <div>
+              <div class="tier-tag">Core Retainer · Most Popular</div>
+              <h3 class="tier-name">Brand Motion Desk</h3>
+              <div class="tier-cadence">4 desks fund 1 full-benefits remote W-2 role</div>
+            </div>
+            <div>
+              <div class="tier-price">$4,200</div>
+              <div class="tier-cadence">Per Month · 72h SLA</div>
+            </div>
+            <ul class="tier-deliverables">
+              <li>8 campaign spots / mo (16:9 + 9:16) + 12 art-directed stills</li>
+              <li>1 hero 30s launch trailer or 3D turntable showcase / mo</li>
+              <li>Dedicated intake desk + 2 revision rounds + full buyout rights</li>
+            </ul>
+            <div>
+              <button type="button" class="ledger-btn" onclick="selectTier('motion_desk')">Load Motion Desk</button>
+            </div>
+          </div>
+
+          <div class="rate-row">
+            <div>
+              <div class="tier-tag">Retainer Tier 03 · Priority</div>
+              <h3 class="tier-name">Full Launch Studio</h3>
+              <div class="tier-cadence">Multi-SKU brands &amp; multi-title publishers</div>
+            </div>
+            <div>
+              <div class="tier-price">$6,000</div>
+              <div class="tier-cadence">Per Month · 48h Priority</div>
+            </div>
+            <ul class="tier-deliverables">
+              <li>14 multi-format spots / mo + 20 campaign stills</li>
+              <li>2 full 30–60s launch films / trailers + custom audio stems</li>
+              <li>Dedicated remote Creative Producer + 3 revision rounds</li>
+            </ul>
+            <div>
+              <button type="button" class="ledger-btn" onclick="selectTier('launch_studio')">Load Launch Studio</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / OPEN-BOOK REMOTE W-2 IMPACT -->
+    <section class="band" id="jobs">
+      <div class="band-inner">
+        <div class="section-head">
+          <div>
+            <div class="section-index">03 / Open-Book W-2 Remote Jobs &amp; Benefits Console</div>
+            <h2 class="section-title">How your retainer funds real remote W-2 careers.</h2>
+          </div>
+          <p class="section-note">
+            Our dedicated local rendering spine eliminates cloud markups so studio margin funds permanent
+            US remote W-2 roles at <strong>$6,650/mo fully loaded</strong> ($60k+ base + payroll taxes +
+            100% medical/dental/vision + 3% 401(k) + 15d PTO via 50-state PEO).
+          </p>
+        </div>
+
+        <div class="econ-grid">
+          <div class="stepper-deck">
+            <h3 class="deck-heading">Model Active Client Retainers</h3>
+
+            <div class="stepper-row">
+              <div>
+                <div class="stepper-title">Sprint Reel ($2,500/mo)</div>
+                <div class="stepper-sub">4 spots + 6 stills / mo</div>
+              </div>
+              <div class="tactile-stepper">
+                <button type="button" aria-label="Decrease Sprint clients" onclick="stepClients('sprint', -1)">−</button>
+                <span class="step-val" id="count-sprint">0</span>
+                <button type="button" aria-label="Increase Sprint clients" onclick="stepClients('sprint', 1)">+</button>
+              </div>
+            </div>
+
+            <div class="stepper-row">
+              <div>
+                <div class="stepper-title">Brand Motion Desk ($4,200/mo)</div>
+                <div class="stepper-sub">8 spots + 12 stills + 1 trailer / mo</div>
+              </div>
+              <div class="tactile-stepper">
+                <button type="button" aria-label="Decrease Motion Desk clients" onclick="stepClients('motion_desk', -1)">−</button>
+                <span class="step-val" id="count-motion_desk">4</span>
+                <button type="button" aria-label="Increase Motion Desk clients" onclick="stepClients('motion_desk', 1)">+</button>
+              </div>
+            </div>
+
+            <div class="stepper-row">
+              <div>
+                <div class="stepper-title">Full Launch Studio ($6,000/mo)</div>
+                <div class="stepper-sub">14 spots + 20 stills + 2 launch films / mo</div>
+              </div>
+              <div class="tactile-stepper">
+                <button type="button" aria-label="Decrease Launch Studio clients" onclick="stepClients('launch_studio', -1)">−</button>
+                <span class="step-val" id="count-launch_studio">0</span>
+                <button type="button" aria-label="Increase Launch Studio clients" onclick="stepClients('launch_studio', 1)">+</button>
+              </div>
+            </div>
+
+            <div class="settlement-toggle" role="group" aria-label="Payment rail">
+              <button type="button" id="pay-card" class="active" onclick="setPayment('card')">Stripe Card (2.9%)</button>
+              <button type="button" id="pay-ach" onclick="setPayment('ach')">Direct ACH (0.8%)</button>
+            </div>
+          </div>
+
+          <div class="econ-readout">
+            <div class="w2-hero-banner">
+              <div>
+                <div class="w2-big-label">Remote US W-2 Full-Benefits Jobs Funded</div>
+                <div style="font-size: 0.85rem; opacity: 0.82;">Health · Dental · Vision · 3% 401(k) · 15d PTO · 50-State PEO</div>
+              </div>
+              <div class="w2-big-count" id="econ-w2-seats">1</div>
+            </div>
+
+            <table class="econ-ledger-table">
+              <tbody>
+                <tr><td>Monthly Recurring Revenue (MRR)</td><td class="econ-highlight" id="econ-mrr">$16,800</td></tr>
+                <tr><td>Annualized Run Rate (ARR)</td><td id="econ-arr">$201,600</td></tr>
+                <tr><td>Direct Processing &amp; Compute/Tooling Overhead</td><td id="econ-ops">$1,088</td></tr>
+                <tr><td>Pre-Payroll Studio Margin</td><td class="econ-green" id="econ-margin">$15,712 (93.5%)</td></tr>
+                <tr><td>Monthly Loaded W-2 Payroll + Benefits Pool</td><td class="econ-green" id="econ-payroll">$6,650</td></tr>
+                <tr><td>Annual Health / 401(k) / PEO Benefits Funded</td><td id="econ-benefits">$12,888 / yr</td></tr>
+                <tr><td>Founder Pay + Operating Reserve (Monthly)</td><td class="econ-highlight" id="econ-founder">$9,062</td></tr>
+                <tr><td>2-Month Safety Reserve Before Next Hire</td><td id="econ-reserve">$26,600</td></tr>
+              </tbody>
+            </table>
+
+            <div class="next-hire-box">
+              <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--emerald); text-transform: uppercase; letter-spacing: 0.12em;">
+                Next Remote W-2 Role on Hiring Ladder
+              </div>
+              <div style="font-weight: 700; margin: 0.25rem 0;" id="econ-next-role"></div>
+              <div style="font-family: var(--font-mono); font-size: 0.76rem;" id="econ-next-gap"></div>
+              <div class="meter-track"><div class="meter-fill" id="econ-util-bar" style="width: 12%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / CLIENT PRODUCTION SLATE -->
+    <section class="band band-white" id="slate">
+      <div class="band-inner">
+        <div class="section-head">
+          <div>
+            <div class="section-index">04 / Book Your $850 Proof Pilot or Retainer</div>
+            <h2 class="section-title">Submit your production slate.</h2>
+          </div>
+          <p class="section-note">
+            Fill out the brief below to generate your scoped commercial production packet and open a
+            pre-filled direct email to our Portland production desk (<code>andrew.white.cog@gmail.com</code>) —
+            we confirm your 72-hour slot within 1 business day.
+          </p>
+        </div>
+
+        <div class="intake-layout">
+          <form class="slate-form" id="intake-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-company">Company / Publisher Name</label>
+                <input id="f-company" name="company" required placeholder="e.g., Ironwood Tabletop Games" />
+              </div>
+              <div class="field">
+                <label for="f-contact">Your Name</label>
+                <input id="f-contact" name="contact_name" required placeholder="e.g., Maya Chen" />
+              </div>
+              <div class="field">
+                <label for="f-email">Business Email</label>
+                <input id="f-email" name="contact_email" type="email" required placeholder="maya@company.com" />
+              </div>
+              <div class="field">
+                <label for="f-tier">Engagement Tier</label>
+                <select id="f-tier" name="tier">
+                  <option value="pilot" selected>72-Hour Proof Pilot — $850 (one-time, 100% credited)</option>
+                  <option value="sprint">Sprint Reel — $2,500/mo</option>
+                  <option value="motion_desk">Brand Motion Desk — $4,200/mo</option>
+                  <option value="launch_studio">Full Launch Studio — $6,000/mo</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-vertical">Industry Vertical</label>
+                <select id="f-vertical" name="vertical">
+                  <option value="d2c_commercial">D2C Footwear / Coffee / Apparel / Auto</option>
+                  <option value="tabletop_miniatures">Tabletop &amp; Miniature Publisher</option>
+                  <option value="indie_games">Indie Game Studio / Steam Publisher</option>
+                  <option value="saas_hardware">SaaS / Hardware Product Launch</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-aspect">Master Aspect Ratio</label>
+                <select id="f-aspect" name="aspect">
+                  <option value="both">Both 16:9 Widescreen + 9:16 Vertical</option>
+                  <option value="16:9">16:9 Widescreen Only (1920×1080)</option>
+                  <option value="9:16">9:16 Vertical Shorts/Reels (1080×1920)</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="f-title">Campaign / Product Title</label>
+                <input id="f-title" name="project_title" required placeholder="e.g., Fall Footwear Drop 15s Reels Campaign" />
+              </div>
+              <div class="field full">
+                <label for="f-brief">Creative Brief &amp; Visual Direction</label>
+                <textarea id="f-brief" name="creative_brief" rows="4" required placeholder="Product details, mood, lighting references, and target launch window..."></textarea>
+              </div>
+              <div class="field full">
+                <label for="f-url">Product / Storefront / Press Kit URL (Optional)</label>
+                <input id="f-url" name="reference_url" placeholder="https://..." />
+              </div>
+              <div class="field full">
+                <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">
+                  Build Commercial Slate &amp; Prepare Email to Studio Desk
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <aside class="receipt-panel">
+            <div class="kicker" style="margin-bottom:0.4rem;">Direct Production Desk Handoff</div>
+            <h3 style="font-family:var(--font-display); margin:0 0 0.4rem; font-size:1.45rem;">
+              Scoped Commercial Slate
+            </h3>
+            <p style="font-size:0.86rem; opacity:0.86; margin:0;">
+              Generates a clean production summary ready to email directly to
+              <a href="mailto:andrew.white.cog@gmail.com" style="color:var(--gold); text-decoration:underline;">andrew.white.cog@gmail.com</a>
+              or download as a structured JSON brief.
+            </p>
+            <div class="receipt-output" id="receipt-output">Fill out the production slate to generate your scoped pilot or retainer summary.
+Direct email: andrew.white.cog@gmail.com
+Turnaround: 72-hour Proof Pilot SLA</div>
+            <div id="brief-actions" style="display:none; gap:0.6rem; flex-wrap:wrap; margin-top:1rem;">
+              <a id="btn-mailto" class="btn-primary" style="padding:0.7rem 1.1rem; font-size:0.82rem;" href="#">Open in Email App</a>
+              <button type="button" class="ctrl-btn" id="btn-copy-brief">Copy Brief Text</button>
+              <button type="button" class="ctrl-btn" id="btn-dl-json">Download JSON</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <div>CASCADE FRAME STUDIO · PORTLAND, OR · REMOTE-FIRST US W-2 COMMERCIAL PRODUCTION HOUSE</div>
+    <div>ALL SHOWCASE CUTS BROADCAST-QA VERIFIED · DIRECT DESK: andrew.white.cog@gmail.com</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
